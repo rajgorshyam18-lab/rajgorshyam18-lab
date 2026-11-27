@@ -127,11 +127,14 @@ Red & White Multimedia Education, Surat
 
 ---
 
-<p><strong>✦ LET'S CONNECT</strong></p><div align="center">
+
+<p><strong>✦ LET'S CONNECT</strong></p>
+
+<div align="center">
   <a href="https://github.com/rajgorshyam18-lab">
     <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/rajgor-shyam-640712450/">
+  <a href="https://www.linkedin.com/in/shyam-gor-2b56a1419/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <br/><br/>
